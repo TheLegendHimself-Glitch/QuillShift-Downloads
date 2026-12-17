@@ -2,13 +2,17 @@
 
 QuillShift is a Markdown and plain-text editor for writing, organizing, and reusing AI prompts. It includes code highlighting, spell check, prompt templates, AGENTS.md templates, reusable snippets, and project history.
 
-## [Download the latest Windows release](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/latest)
+## [Download QuillShift 0.1.0-beta.34 for Windows x64](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/download/v0.1.0-beta.34/QuillShift-0.1.0-beta.34-Setup-x64.exe)
 
-1. Under **Assets**, download the file ending in **Setup-x64.exe**. The ZIP and tar.gz archives contain this README.
-2. Close QuillShift, then run the installer. The beta is unsigned. You can compare the file’s SHA-256 checksum with the value on the release page before installing.
+[Release v0.1.0-beta.34](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/tag/v0.1.0-beta.34) · 9.4 MiB · Windows 10 and 11
+
+**Installer SHA-256** `e2a5b195f1e4e9133548561c3edda10adc799a8dfed002ed8aa9c20cef86371f`
+
+1. Download **QuillShift-0.1.0-beta.34-Setup-x64.exe** using the link above. The ZIP and tar.gz archives on GitHub contain documentation only.
+2. Close QuillShift, then run the installer. You can compare its SHA-256 checksum with the value above before installing.
 3. Launch **QuillShift Beta** from the Windows Start menu.
 
-Windows 10 or 11 x64 and .NET Framework 4.8 or later are required. Setup includes the WebView2 bootstrapper, which needs internet access if the runtime is missing. Codex integration is optional and requires a local Codex installation and sign-in.
+The beta installer is unsigned. Setup requires .NET Framework 4.8 or later. Setup includes the WebView2 bootstrapper, which needs internet access if the runtime is missing. Codex integration is optional and requires a local Codex installation and sign-in.
 
 ## Updates
 
