@@ -2,13 +2,13 @@
 
 QuillShift is a Markdown and plain-text editor for writing, organizing, and reusing AI prompts. It includes code highlighting, spell check, prompt templates, AGENTS.md templates, reusable snippets, and project history.
 
-## [Download QuillShift 0.1.0-beta.36 for Windows x64](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/download/v0.1.0-beta.36/QuillShift-0.1.0-beta.36-Setup-x64.exe)
+## [Download QuillShift 0.1.0-beta.37 for Windows x64](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/download/v0.1.0-beta.37/QuillShift-0.1.0-beta.37-Setup-x64.exe)
 
-[Release v0.1.0-beta.36](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/tag/v0.1.0-beta.36) · 9.4 MiB · Windows 10 and 11
+[Release v0.1.0-beta.37](https://github.com/TheLegendHimself-Glitch/QuillShift-Downloads/releases/tag/v0.1.0-beta.37) · 9.4 MiB · Windows 10 and 11
 
-**Installer SHA-256** `6295800e12f3fd6c05d8a36b78253b80eb0e4d46cddc79a82462f1b9889bc61a`
+**Installer SHA-256** `df9a5d2f62b646eccaac18f809f408bd594c902f8ecf455079db5c56878b477f`
 
-1. Download **QuillShift-0.1.0-beta.36-Setup-x64.exe** using the link above. The ZIP and tar.gz archives on GitHub contain documentation only.
+1. Download **QuillShift-0.1.0-beta.37-Setup-x64.exe** using the link above. The ZIP and tar.gz archives on GitHub contain documentation only.
 2. Close QuillShift, then run the installer. You can compare its SHA-256 checksum with the value above before installing.
 3. Launch **QuillShift Beta** from the Windows Start menu.
 
